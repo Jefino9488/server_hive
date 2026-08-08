@@ -18,14 +18,14 @@ export function DashboardPreview() {
             {/* Header */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-border-strong bg-bg-surface">
               <div className="flex items-center gap-3 text-text-primary font-bold">
-                <div className="w-5 h-5 bg-text-primary flex items-center justify-center">
+                <div className="w-5 h-5 bg-primary flex items-center justify-center">
                   <div className="w-2.5 h-2.5 border-2 border-bg-base"></div>
                 </div>
                 SERVERHIVE
               </div>
               <div className="flex items-center gap-4 text-xs font-bold text-text-muted">
                 <div className="flex items-center gap-1.5 bg-bg-base px-3 py-1.5 border border-border-strong uppercase tracking-wider">
-                  <span className="w-1.5 h-1.5 bg-text-primary"></span>
+                  <span className="w-1.5 h-1.5 bg-mint"></span>
                   Build Node Connected
                 </div>
               </div>
@@ -46,7 +46,7 @@ export function DashboardPreview() {
                 </div>
 
                 <div className="w-full h-1 bg-border-strong overflow-hidden mb-8">
-                  <div className="h-full bg-text-primary w-[82%] relative">
+                  <div className="h-full bg-primary w-[82%] relative">
                   </div>
                 </div>
 
@@ -57,7 +57,7 @@ export function DashboardPreview() {
                     </div>
                     <div className="text-text-primary font-mono font-bold text-lg mb-1">78%</div>
                     <div className="w-full h-1 bg-border-strong overflow-hidden">
-                      <div className="h-full bg-text-primary w-[78%]" />
+                      <div className="h-full bg-primary w-[78%]" />
                     </div>
                   </div>
                   <div>
@@ -66,7 +66,7 @@ export function DashboardPreview() {
                     </div>
                     <div className="text-text-primary font-mono font-bold text-lg mb-1">11.4 / 16 GB</div>
                     <div className="w-full h-1 bg-border-strong overflow-hidden">
-                      <div className="h-full bg-text-primary w-[71%]" />
+                      <div className="h-full bg-primary w-[71%]" />
                     </div>
                   </div>
                   <div>
@@ -75,7 +75,7 @@ export function DashboardPreview() {
                     </div>
                     <div className="text-text-primary font-mono font-bold text-lg mb-1">214 / 400 GB</div>
                     <div className="w-full h-1 bg-border-strong overflow-hidden">
-                      <div className="h-full bg-text-primary w-[53%]" />
+                      <div className="h-full bg-primary w-[53%]" />
                     </div>
                   </div>
                 </div>
@@ -88,21 +88,21 @@ export function DashboardPreview() {
                   <ul className="space-y-3">
                     <li className="flex items-center justify-between text-sm">
                       <div className="flex items-center gap-2 text-text-secondary font-bold">
-                        <span className="w-1.5 h-1.5 bg-text-primary" /> Build Node
+                        <span className="w-1.5 h-1.5 bg-mint" /> Build Node
                       </div>
-                      <span className="text-text-primary font-bold uppercase text-xs tracking-wider">Healthy</span>
+                      <span className="text-mint font-bold uppercase text-xs tracking-wider">Healthy</span>
                     </li>
                     <li className="flex items-center justify-between text-sm">
                       <div className="flex items-center gap-2 text-text-secondary font-bold">
-                        <span className="w-1.5 h-1.5 bg-text-primary" /> Storage
+                        <span className="w-1.5 h-1.5 bg-mint" /> Storage
                       </div>
-                      <span className="text-text-primary font-bold uppercase text-xs tracking-wider">Healthy</span>
+                      <span className="text-mint font-bold uppercase text-xs tracking-wider">Healthy</span>
                     </li>
                     <li className="flex items-center justify-between text-sm">
                       <div className="flex items-center gap-2 text-text-secondary font-bold">
-                        <span className="w-1.5 h-1.5 bg-text-primary" /> Network
+                        <span className="w-1.5 h-1.5 bg-mint" /> Network
                       </div>
-                      <span className="text-text-primary font-bold uppercase text-xs tracking-wider">Healthy</span>
+                      <span className="text-mint font-bold uppercase text-xs tracking-wider">Healthy</span>
                     </li>
                   </ul>
                 </div>
@@ -118,9 +118,9 @@ export function DashboardPreview() {
                       </div>
                     </li>
                     <li className="flex gap-3 text-sm">
-                      <div className="mt-0.5"><Activity className="w-4 h-4 text-text-primary" /></div>
+                      <div className="mt-0.5"><Activity className="w-4 h-4 text-primary" /></div>
                       <div>
-                        <div className="text-text-primary font-bold">Uploading to Drive...</div>
+                        <div className="text-primary font-bold">Uploading to Drive...</div>
                         <div className="text-xs text-text-muted mt-1 uppercase tracking-wider font-bold">In progress</div>
                       </div>
                     </li>

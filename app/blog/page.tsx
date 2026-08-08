@@ -45,16 +45,16 @@ export default function Blog() {
           {posts.map((post, i) => (
             <article key={i} className="group bg-bg-surface border border-border-strong p-8 hover:bg-bg-elevated transition-colors cursor-pointer flex flex-col">
               <div className="flex items-center justify-between text-xs font-medium text-text-muted mb-4 pb-4 border-b border-border-subtle uppercase tracking-widest">
-                <span className="text-text-primary">{post.category}</span>
+                <span className="text-primary">{post.category}</span>
                 <span>{post.date}</span>
               </div>
-              <h2 className="text-xl font-bold text-text-primary mb-3 group-hover:underline transition-all">
+              <h2 className="text-xl font-bold text-text-primary mb-3 group-hover:text-primary transition-colors">
                 {post.title}
               </h2>
               <p className="text-sm text-text-secondary leading-relaxed mb-8 flex-grow">
                 {post.excerpt}
               </p>
-              <div className="flex items-center gap-2 text-sm font-medium text-text-primary mt-auto">
+              <div className="flex items-center gap-2 text-sm font-medium text-primary mt-auto">
                 Read article <ArrowRight className="w-4 h-4" />
               </div>
             </article>

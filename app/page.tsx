@@ -1,9 +1,7 @@
 import { Hero } from "./components/Hero";
 import { TrustStrip } from "./components/TrustStrip";
 import { PlatformEcosystem } from "./components/PlatformEcosystem";
-import { Features } from "./components/Features";
-import { AospSection } from "./components/AospSection";
-import { DashboardPreview } from "./components/DashboardPreview";
+import { BentoGrid } from "./components/BentoGrid";
 import { Workflow } from "./components/Workflow";
 import { WhyServerHive } from "./components/WhyServerHive";
 
@@ -13,9 +11,7 @@ export default function Home() {
       <Hero />
       <TrustStrip />
       <PlatformEcosystem />
-      <Features />
-      <AospSection />
-      <DashboardPreview />
+      <BentoGrid />
       <Workflow />
       <WhyServerHive />
     </>

@@ -1,39 +1,109 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand: #000000;
-  --color-brand-light: #333333;
-  --color-brand-dark: #000000;
+  --font-sans: var(--font-inter), sans-serif;
+  --font-heading: var(--font-outfit), sans-serif;
+
   --color-bg-base: var(--background);
   --color-bg-surface: var(--surface);
-  --color-bg-elevated: var(--surface-elevated);
-  --color-text-primary: var(--foreground);
-  --color-text-secondary: var(--foreground-muted);
-  --color-text-muted: var(--foreground-subtle);
+  --color-bg-elevated: var(--surface-secondary);
+  --color-bg-tertiary: var(--surface-tertiary);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+
   --color-border-subtle: var(--border);
-  --color-border-strong: var(--border-strong);
+  --color-border-strong: var(--border-hover);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+
+  --color-cyan: var(--cyan);
+  --color-cyan-soft: var(--cyan-soft);
+
+  --color-sky: var(--sky);
+  --color-sky-soft: var(--sky-soft);
+
+  --color-mint: var(--mint);
+  --color-mint-soft: var(--mint-soft);
+
+  --color-pink: var(--pink);
+  --color-pink-soft: var(--pink-soft);
+
+  --color-yellow: var(--yellow);
+  --color-yellow-soft: var(--yellow-soft);
 }
 
 :root {
-  --background: #ffffff;
-  --surface: #f9fafb;
-  --surface-elevated: #f3f4f6;
-  --foreground: #000000;
-  --foreground-muted: #4b5563;
-  --foreground-subtle: #9ca3af;
-  --border: #e5e7eb;
-  --border-strong: #d1d5db;
+  --background: #FAFAF8;
+  --foreground: #17151F;
+
+  --surface: #FFFFFF;
+  --surface-secondary: #F7F5FC;
+  --surface-tertiary: #F0ECFA;
+
+  --border: #E8E3F0;
+  --border-hover: #D8CFF0;
+
+  --text-primary: #17151F;
+  --text-secondary: #68647A;
+  --text-muted: #9691A8;
+
+  --primary: #7C3AED;
+  --primary-hover: #6D28D9;
+  --primary-soft: #EDE9FE;
+
+  --cyan: #22D3EE;
+  --cyan-soft: #CFFAFE;
+
+  --sky: #60A5FA;
+  --sky-soft: #DBEAFE;
+
+  --mint: #5EEAD4;
+  --mint-soft: #CCFBF1;
+
+  --pink: #F9A8D4;
+  --pink-soft: #FCE7F3;
+
+  --yellow: #FDE68A;
+  --yellow-soft: #FEF3C7;
 }
 
 .dark {
-  --background: #000000;
-  --surface: #111111;
-  --surface-elevated: #1a1a1a;
-  --foreground: #ffffff;
-  --foreground-muted: #a1a1aa;
-  --foreground-subtle: #71717a;
-  --border: #27272a;
-  --border-strong: #3f3f46;
+  --background: #09080F;
+  --foreground: #F7F5FF;
+
+  --surface: #11101A;
+  --surface-secondary: #171522;
+  --surface-tertiary: #1D1A2A;
+
+  --border: #29243A;
+  --border-hover: #3B3452;
+
+  --text-primary: #F7F5FF;
+  --text-secondary: #AAA4BB;
+  --text-muted: #777184;
+
+  --primary: #8B5CF6;
+  --primary-hover: #A78BFA;
+  --primary-soft: #2E1F4D;
+
+  --cyan: #22D3EE;
+  --cyan-soft: #12383E;
+
+  --sky: #60A5FA;
+  --sky-soft: #172E4D;
+
+  --mint: #5EEAD4;
+  --mint-soft: #123A35;
+
+  --pink: #F9A8D4;
+  --pink-soft: #44253A;
+
+  --yellow: #FDE68A;
+  --yellow-soft: #443B1B;
 }
 
 body {
@@ -44,24 +114,41 @@ body {
 }
 
 ::selection {
-  background-color: rgba(0, 0, 0, 0.1);
-  color: inherit;
+  background-color: var(--primary-soft);
+  color: var(--primary-hover);
 }
 
 .dark ::selection {
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: var(--primary-soft);
+  color: var(--primary-hover);
 }
 
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
+  height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: var(--background);
+  background: transparent;
 }
 ::-webkit-scrollbar-thumb {
   background: var(--border-strong);
+  border-radius: 8px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--foreground-subtle);
+  background: var(--primary);
+}
+
+@utility bg-hero-gradient {
+  background: radial-gradient(circle at 20% 20%, rgba(196,181,253,.35), transparent 35%),
+              radial-gradient(circle at 80% 20%, rgba(96,165,250,.25), transparent 35%),
+              radial-gradient(circle at 60% 80%, rgba(249,168,212,.25), transparent 35%);
+}
+
+@utility bg-dark-glow {
+  background: radial-gradient(circle at 50% 100%, rgba(124, 58, 237, 0.28), transparent 55%);
+}
+
+@utility bg-pastel-gradient {
+  background: linear-gradient(135deg, #DDD6FE 0%, #BAE6FD 45%, #CCFBF1 70%, #FCE7F3 100%);
 }

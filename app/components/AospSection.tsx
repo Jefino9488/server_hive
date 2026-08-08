@@ -24,7 +24,7 @@ export function AospSection() {
                 "Release builds"
               ].map((item, i) => (
                 <li key={i} className="flex items-center gap-3 text-text-primary">
-                  <span className="w-1.5 h-1.5 bg-text-primary" />
+                  <span className="w-1.5 h-1.5 bg-primary" />
                   {item}
                 </li>
               ))}
@@ -39,20 +39,20 @@ export function AospSection() {
               
               <div className="p-6 font-mono text-sm leading-relaxed text-text-secondary bg-bg-base">
                 <div className="mb-4">
-                  <span className="text-text-primary font-bold">$</span> lunch lineage_xaga-userdebug
+                  <span className="text-cyan font-bold">$</span> lunch lineage_xaga-userdebug
                 </div>
                 <div className="mb-4">
-                  <span className="text-text-primary font-bold">$</span> mka bacon
+                  <span className="text-cyan font-bold">$</span> mka bacon
                 </div>
                 
                 <div className="text-text-muted mb-1">[ 42%] Building Android framework</div>
                 <div className="text-text-muted mb-1">[ 67%] Compiling vendor components</div>
                 <div className="text-text-muted mb-1">[ 84%] Packaging system image</div>
                 <div className="text-text-muted mb-4">[ 96%] Creating target files</div>
-                <div className="text-text-primary mb-6">[100%] Build completed</div>
+                <div className="text-mint mb-6 font-bold">[100%] Build completed</div>
                 
                 <div className="text-text-primary font-bold flex items-center gap-2">
-                  <span>✓</span> Build successful
+                  <span className="text-mint">✓</span> Build successful
                 </div>
               </div>
             </div>

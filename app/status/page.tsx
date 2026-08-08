@@ -26,8 +26,8 @@ export default function Status() {
         </div>
 
         <div className="bg-bg-surface border border-border-strong p-6 flex items-center gap-4 mb-12">
-          <CheckCircle2 className="w-6 h-6 text-text-primary" />
-          <span className="text-lg font-bold text-text-primary uppercase tracking-wide">All Systems Operational</span>
+          <CheckCircle2 className="w-6 h-6 text-mint" />
+          <span className="text-lg font-bold text-mint uppercase tracking-wide">All Systems Operational</span>
         </div>
 
         <div className="bg-bg-surface border border-border-strong mb-12">
@@ -38,8 +38,8 @@ export default function Status() {
             {systems.map((sys, i) => (
               <div key={i} className="px-6 py-4 flex items-center justify-between hover:bg-bg-elevated transition-colors">
                 <span className="text-text-primary font-medium">{sys.name}</span>
-                <span className="text-text-primary text-sm font-bold uppercase flex items-center gap-2">
-                  <span className="w-2 h-2 bg-text-primary border border-border-strong" />
+                <span className="text-mint text-sm font-bold uppercase flex items-center gap-2">
+                  <span className="w-2 h-2 bg-mint border border-mint/20" />
                   {sys.status}
                 </span>
               </div>
